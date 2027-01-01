@@ -431,6 +431,7 @@ Memory dynamics describe the operational lifecycle of memory.
 
 | Paper | Year | Description | Links |
 |-------|------|-------------|-------|
+| MixUA | 2026 | Distills user-agent trajectories into lessons and assigns each one to a user-agent pair, user, agent, or global scope by whom it benefits and what it may disclose; with five users and seven agents, raises pass rates by up to 16 points over no memory and 5 over a single global memory. | [[arXiv]](https://arxiv.org/abs/2611.10439) |
 | Recuris | 2026 | Couples persistent experiential memory with dynamically maintained working memory so skill selection is grounded in current task progress, and uses structured traces for component-level failure attribution. | [[arXiv]](https://arxiv.org/abs/2608.24876) |
 | HyperSkill | 2026 | Hypergraph-structured skill memory with subtask and skill nodes linked by trajectory hyperedges, plus dual-path retrieval ranked by co-occurrence; reports +11.51 on GAIA and +11.18 on WebWalkerQA over ten memory baselines. | [[arXiv]](https://arxiv.org/abs/2608.16114) [[GitHub]](https://github.com/rux001/HyperSkill) |
 | SESA | 2026 | Self-evolving search agents combining self-play (a challenger poses questions, a solver answers) with a persistent skill memory distilled from failed rollouts; improves accuracy over plain self-play on seven benchmarks. | [[arXiv]](https://arxiv.org/abs/2607.29468) [[GitHub]](https://github.com/Zenghuang-Fu/SESA-Self-Evolving-Search-Agents) |
